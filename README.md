@@ -25,8 +25,28 @@ This project analyzes sample day-to-day Google search behavior data to understan
 - Monthly search trend
 - Search intent analysis
 
-## Dashboard
-The Power BI dashboard includes KPI cards, slicers, category analysis, monthly trend, top search queries, and device-wise search usage.
+## Dashboard Screenshots
+
+### Excel Dashboard
+![Excel Dashboard](excel.png)
+
+### Power BI Dashboard
+![Power BI Dashboard](powerbi.png)
+
+## Dashboard Features
+- KPI cards
+- State and device slicers
+- Category-wise search analysis
+- Monthly search trend
+- Top 10 search queries
+- Device-wise search usage
+
+## Key Insights
+- Mobile devices are commonly used for daily search activity.
+- Users search for daily needs such as weather, jobs, food, travel, and bill payments.
+- Category-wise analysis helps identify popular search topics.
+- City and state analysis helps understand regional search behavior.
+- Monthly trends help understand changes in search demand over time.
 
 ## Note
 This dataset is sample/synthetic data created for learning and portfolio purposes. It is not official Google user data.
